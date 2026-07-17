@@ -3,9 +3,56 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Pickett Produce — Fresh from Oshkosh</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <meta name="description" content="Pickett Produce — first-generation family farm in Oshkosh, WI run by identical twin brothers Brady & Bryce Rennert. Farm stand at 2803 Witzel Ave, Oshkosh Farmers Market Saturdays, raw honey, cut flowers, melons, sweet corn, heirloom tomatoes, and more.">
+  <meta property="og:title" content="Pickett Produce — Fresh from Oshkosh">
+  <meta property="og:description" content="Family farm stand in Oshkosh, WI. Tomatoes, melons, sweet corn, raw honey, cut flowers. Saturdays at the Oshkosh Farmers Market. Mon–Sat 9–5 at 2803 Witzel Ave.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://billthorpe522.github.io/pickett-produce/">
+  <meta name="theme-color" content="#3a7a3f">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%233a7a3f'/%3E%3Cpath d='M22 38c0-6 5-10 10-10s10 4 10 10' stroke='%23f7f5f0' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3Cellipse cx='32' cy='42' rx='10' ry='4' fill='%23f7f5f0'/%3E%3C/svg%3E">
+  <title>Pickett Produce — Fresh from Oshkosh, WI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Pickett Produce",
+    "description": "First-generation family farm in Oshkosh, Wisconsin run by identical twin brothers Brady & Bryce Rennert. Farm stand + Oshkosh Farmers Market vendor. Raw honey, cut flowers, melons, sweet corn, heirloom tomatoes, greenhouse cucumbers. CSA on hiatus for 2026.",
+    "image": "https://billthorpe522.github.io/pickett-produce/",
+    "url": "https://billthorpe522.github.io/pickett-produce/",
+    "telephone": "+1-920-379-0384",
+    "email": "pickettproduce.wi@gmail.com",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "2803 Witzel Ave",
+      "addressLocality": "Oshkosh",
+      "addressRegion": "WI",
+      "postalCode": "54904",
+      "addressCountry": "US"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 44.0185,
+      "longitude": -88.6032
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+        "opens": "09:00",
+        "closes": "17:00"
+      }
+    ],
+    "sameAs": [
+      "https://www.facebook.com/PickettProduceWI/",
+      "https://www.instagram.com/pickettproduce/",
+      "https://www.pickettproduce.com/"
+    ]
+  }
+  </script>
+<!-- cache-bust: 2026-07-17 -->
 <style>
 /* ── Reset & Base ── */
 *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
@@ -23,13 +70,6 @@ a { text-decoration: none; color: inherit; }
 /* ── Utility ── */
 .container { max-width: 1200px; margin: 0 auto; padding: 0 2rem; }
 .serif { font-family: 'Instrument Serif', Georgia, serif; }
-.tag {
-  display: inline-block;
-  font-size: 0.7rem; font-weight: 600; letter-spacing: 0.06em;
-  text-transform: uppercase;
-  padding: 0.35rem 0.85rem;
-  border-radius: 100px;
-}
 
 /* ── Navigation ── */
 nav {
@@ -91,22 +131,29 @@ nav.scrolled .links a:hover { color: #2a2824; }
   margin-bottom: 0.75rem;
 }
 .hero-content .subtitle {
-  font-size: clamp(1rem, 2vw, 1.3rem);
-  color: rgba(255,255,255,0.75);
+  font-size: clamp(1rem, 2vw, 1.25rem);
+  color: rgba(255,255,255,0.78);
   font-weight: 400;
-  margin-bottom: 2.5rem;
-  max-width: 560px;
+  margin-bottom: 1.5rem;
+  max-width: 600px;
   margin-left: auto; margin-right: auto;
 }
-.hero-cta {
-  display: inline-flex; align-items: center; gap: 0.6rem;
-  font-size: 0.85rem; font-weight: 600;
-  color: #fff; background: #3a7a3f;
-  padding: 0.9rem 2rem;
-  border-radius: 100px;
-  transition: background 0.2s, transform 0.15s;
+.hero-meta {
+  display: flex; flex-wrap: wrap; justify-content: center;
+  gap: 0.75rem; margin-bottom: 2rem;
 }
-.hero-cta:hover { background: #2d6632; transform: translateY(-1px); }
+.hero-meta-item {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  font-size: 0.78rem; font-weight: 500;
+  color: rgba(255,255,255,0.85);
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.12);
+  padding: 0.5rem 1rem; border-radius: 100px;
+  backdrop-filter: blur(6px);
+}
+.dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; display: inline-block; }
+.dot-green { background: #8cc87a; box-shadow: 0 0 0 4px rgba(140,200,122,0.18); }
+.dot-amber { background: #f0b860; box-shadow: 0 0 0 4px rgba(240,184,96,0.18); }
 .scroll-indicator {
   position: absolute; bottom: 2.5rem; left: 50%; transform: translateX(-50%);
   color: rgba(255,255,255,0.4);
@@ -134,6 +181,80 @@ section { padding: 6rem 0; }
   font-size: 1rem; color: #6a6860;
   max-width: 600px; line-height: 1.7;
 }
+
+/* ── What's Fresh This Week ── */
+#now { background: #fff; }
+.now-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem; margin-top: 3rem;
+}
+.now-card {
+  padding: 1.5rem;
+  background: #f7f5f0;
+  border: 1px solid #eceae2;
+  border-radius: 1rem;
+  transition: transform 0.15s, border-color 0.15s;
+}
+.now-card:hover { transform: translateY(-2px); border-color: rgba(58,122,63,0.25); }
+.now-card-emoji { font-size: 1.75rem; margin-bottom: 0.5rem; }
+.now-card h3 { font-size: 1rem; font-weight: 600; margin-bottom: 0.35rem; color: #1a1a14; }
+.now-status {
+  font-size: 0.72rem; font-weight: 600; text-transform: uppercase;
+  letter-spacing: 0.06em; color: #3a7a3f; margin-bottom: 0.6rem;
+}
+.now-card p { font-size: 0.86rem; color: #5a5852; line-height: 1.55; }
+.now-card .now-note {
+  font-size: 0.78rem; color: #8a887a; margin-top: 0.75rem;
+  padding-top: 0.6rem; border-top: 1px dashed rgba(58,122,63,0.15);
+}
+.now-card .now-note a {
+  color: #3a7a3f; font-weight: 500; text-decoration: none;
+}
+.now-card .now-note a:hover { text-decoration: underline; }
+.now-cta {
+  margin-top: 2.5rem; text-align: center;
+  padding: 1.5rem 2rem;
+  background: #f7f5f0;
+  border-radius: 14px;
+  border: 1px dashed rgba(58,122,63,0.25);
+}
+.now-cta p { font-size: 0.95rem; color: #5a5852; margin-bottom: 0.4rem; }
+.now-cta strong { color: #1a1a14; }
+.now-cta-link {
+  display: inline-block; font-size: 0.9rem; font-weight: 600;
+  color: #3a7a3f; text-decoration: none;
+}
+.now-cta-link:hover { text-decoration: underline; }
+
+/* ── Cropland callout ── */
+.cropland-strip {
+  background: #f7f5f0;
+  border-top: 1px solid #eceae2;
+  border-bottom: 1px solid #eceae2;
+  padding: 2.5rem 0;
+  margin-top: 3rem;
+}
+.cropland-inner {
+  display: flex; flex-wrap: wrap; gap: 1.5rem;
+  align-items: center; justify-content: space-between;
+  padding: 0 2rem;
+  max-width: 1200px; margin: 0 auto;
+}
+.cropland-text { flex: 1 1 320px; }
+.cropland-text h3 {
+  font-family: 'Instrument Serif', Georgia, serif;
+  font-size: 1.4rem; font-weight: 400; color: #1a1a14;
+  margin-bottom: 0.35rem;
+}
+.cropland-text p { font-size: 0.9rem; color: #5a5852; line-height: 1.6; max-width: 520px; }
+.cropland-cta {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  background: #3a7a3f; color: #fff;
+  padding: 0.85rem 1.5rem; border-radius: 100px;
+  font-size: 0.85rem; font-weight: 600;
+  text-decoration: none; transition: background 0.2s;
+}
+.cropland-cta:hover { background: #2d6632; }
 
 /* ── The Story ── */
 #story { background: #fff; }
@@ -193,7 +314,7 @@ section { padding: 6rem 0; }
 /* ── What We Grow ── */
 #produce { background: #f7f5f0; }
 .produce-grid {
-  display: grid; grid-template-columns: repeat(3, 1fr);
+  display: grid; grid-template-columns: repeat(2, 1fr);
   gap: 1.5rem; margin-top: 3rem;
 }
 .produce-card {
@@ -310,7 +431,7 @@ section { padding: 6rem 0; }
   font-size: 0.88rem;
 }
 .visit-card .detail:last-child { border-bottom: none; }
-.visit-card .detail .label { font-weight: 600; min-width: 5rem; color: #3a7a3f; }
+.visit-card .detail .label { font-weight: 600; min-width: 5.5rem; color: #3a7a3f; }
 .visit-card .detail .value { color: #5a5852; }
 .visit-card .map-placeholder {
   margin-top: 1.25rem;
@@ -323,6 +444,11 @@ section { padding: 6rem 0; }
 }
 .visit-card .map-placeholder img {
   width: 100%; height: 100%; object-fit: cover;
+}
+.visit-card .map-placeholder a {
+  display: flex; align-items: center; justify-content: center;
+  gap: 0.5rem; width: 100%; height: 100%;
+  color: #5a5852; font-size: 0.82rem; font-weight: 500;
 }
 
 /* ── CTA / Footer ── */
@@ -340,7 +466,7 @@ section { padding: 6rem 0; }
 }
 #cta p {
   font-size: 1rem; color: #9aaa8a;
-  max-width: 480px; margin: 0 auto 2rem;
+  max-width: 520px; margin: 0 auto 2rem;
 }
 .cta-group {
   display: flex; gap: 1rem; justify-content: center;
@@ -354,6 +480,7 @@ section { padding: 6rem 0; }
   border-radius: 100px;
   border: none; cursor: pointer;
   transition: background 0.2s;
+  text-decoration: none;
 }
 .cta-primary:hover { background: #4a8f4f; }
 .cta-secondary {
@@ -362,6 +489,8 @@ section { padding: 6rem 0; }
   color: #c8d8b8; border: 1px solid rgba(255,255,255,0.15);
   padding: 0.9rem 2rem;
   border-radius: 100px;
+  background: transparent;
+  text-decoration: none;
   transition: background 0.2s;
 }
 .cta-secondary:hover { background: rgba(255,255,255,0.05); }
@@ -374,6 +503,7 @@ section { padding: 6rem 0; }
 .footer-bottom .social {
   display: flex; gap: 1.25rem; justify-content: center;
   margin-bottom: 1rem;
+  flex-wrap: wrap;
 }
 .footer-bottom .social a {
   color: #5a7a4a; font-size: 0.8rem; font-weight: 500;
@@ -415,7 +545,8 @@ section { padding: 6rem 0; }
 @media (max-width: 900px) {
   .story-layout { grid-template-columns: 1fr; gap: 2rem; }
   .story-image img { height: 350px; }
-  .produce-grid { grid-template-columns: 1fr 1fr; }
+  .now-grid { grid-template-columns: 1fr 1fr; }
+  .cropland-inner { gap: 1rem; padding: 0 1.25rem; }
   .community-grid { grid-template-columns: 1fr; }
   .visit-grid { grid-template-columns: 1fr; }
   .gallery-grid { grid-template-columns: 1fr 1fr; }
@@ -424,12 +555,16 @@ section { padding: 6rem 0; }
   .container { padding: 0 1.25rem; }
   section { padding: 4rem 0; }
   nav .links { display: none; }
+  .now-grid { grid-template-columns: 1fr; }
   .produce-grid { grid-template-columns: 1fr; }
   .gallery-grid { grid-template-columns: 1fr; }
   .gallery-grid .tall { grid-row: span 1; }
   .story-highlights { grid-template-columns: 1fr; }
   .hero-content h1 { font-size: 2.75rem; }
+  .hero-meta { flex-direction: column; gap: 0.5rem; align-items: center; }
   .newsletter-form { flex-direction: column; }
+  .cta-group { flex-direction: column; align-items: stretch; }
+  .cta-primary, .cta-secondary { justify-content: center; }
 }
 </style>
 </head>
@@ -440,6 +575,7 @@ section { padding: 6rem 0; }
   <span class="logo">Pickett Produce</span>
   <div class="links">
     <a href="#story">Our Story</a>
+    <a href="#now">What's Fresh</a>
     <a href="#produce">What We Grow</a>
     <a href="#community">Community</a>
     <a href="#gallery">Gallery</a>
@@ -452,10 +588,13 @@ section { padding: 6rem 0; }
   <div class="hero-bg"></div>
   <div class="hero-overlay"></div>
   <div class="hero-content">
-    <div class="pill">Family Farm &mdash; Oshkosh, Wisconsin</div>
+    <div class="pill">Family Farm &middot; Oshkosh, Wisconsin</div>
     <h1>Pickett<br>Produce</h1>
-    <p class="subtitle">Fresh, locally-grown vegetables, honey &amp; more — grown by hand with respect for the land and the community that feeds us.</p>
-
+    <p class="subtitle">Fresh, locally-grown vegetables, honey &amp; flowers &mdash; harvested by hand by identical twins Brady &amp; Bryce. Open six days a week at our Witzel Avenue stand and Saturdays at the Oshkosh Farmers Market.</p>
+    <div class="hero-meta">
+      <span class="hero-meta-item"><span class="dot dot-green"></span>Farm stand open Mon&ndash;Sat &middot; 9 AM &ndash; 5 PM</span>
+      <span class="hero-meta-item"><span class="dot dot-amber"></span>Saturdays 8 AM &ndash; 12:30 PM at the Oshkosh Farmers Market</span>
+    </div>
   </div>
   <div class="scroll-indicator">Scroll</div>
 </section>
@@ -470,16 +609,18 @@ section { padding: 6rem 0; }
              alt="Pickett Produce farm stand">
       </div>
       <div class="story-content">
-        <h2>From the soil up — the Rennert brothers</h2>
-        <p><strong>Brady and Bryce Rennert</strong> are identical twin brothers and first-generation farmers. They didn't grow up on a farm — they chose this path. It started in the horticulture program at Oshkosh West High School, where they discovered a love for growing things that went far deeper than a class project.</p>
-        <p>They competed in FFA (Future Farmers of America) at state and national levels — and <strong>won both years</strong> they entered. Those wins opened their eyes to a career in farming that neither had considered possible.</p>
+        <h2>From the soil up &mdash; the Rennert brothers</h2>
+        <p><strong>Brady and Bryce Rennert</strong> are identical twin brothers and first-generation farmers. They didn't grow up on a farm &mdash; they chose this path. It started in the horticulture program at Oshkosh West High School, where they discovered a love for growing things that went far deeper than a class project.</p>
+        <p>They competed in FFA (Future Farmers of America) at state and national levels &mdash; and <strong>won both years</strong> they entered. Those wins opened their eyes to a career in farming that neither had considered possible.</p>
 
         <div class="story-quote">
-          <p>"Our high school teachers at Oshkosh West opened our eyes to a career path that we weren't familiar with. They helped us unlock the possibilities of a life in farming."</p>
-          <div class="attr">— Brady Rennert</div>
+          <p>&ldquo;Our high school teachers at Oshkosh West opened our eyes to a career path that we weren't familiar with. They helped us unlock the possibilities of a life in farming.&rdquo;</p>
+          <div class="attr">&mdash; Brady Rennert</div>
         </div>
 
-        <p>In 2016, they set up their first booth at the Oshkosh Farmers Market. Today they run a full operation — fields, greenhouses, honeybee hives, and a farm stand open four days a week — all while staying deeply hands-on from soil prep to Saturday sales.</p>
+        <p>In 2016, they set up their first booth at the Oshkosh Farmers Market. Today they run a full operation &mdash; fields, greenhouses, honeybee hives, and a farm stand open six days a week &mdash; all while staying deeply hands-on from soil prep to Saturday sales.</p>
+
+        <p style="font-size:0.85rem;color:#8a887a;margin-top:-0.5rem;font-style:italic;">Note: our CSA program is on hiatus for the 2026 season while we focus on the farm stand and the Saturday market. We hope to bring it back in a future season.</p>
 
         <div class="story-highlights">
           <div class="story-highlight"><div class="num">2016</div><div class="label">First Farmers Market</div></div>
@@ -492,37 +633,116 @@ section { padding: 6rem 0; }
   </div>
 </section>
 
+<!-- What's Fresh This Week -->
+<section id="now">
+  <div class="container">
+    <div class="section-label">On the stand this week</div>
+    <h2 class="section-title">What's fresh right now</h2>
+    <p class="section-desc">Updated as Bryce and Brady bring it out of the field. The farm stand and Oshkosh Farmers Market change with the weather &mdash; call or message before you drive if you're looking for something specific.</p>
+
+    <div class="now-grid">
+      <div class="now-card">
+        <div class="now-card-emoji">🌽</div>
+        <h3>Sweet corn</h3>
+        <p class="now-status">In season &middot; first pick mid-July</p>
+        <p>Early variety is small-eared but full-flavored. Picked at dawn, on the stand by 9.</p>
+      </div>
+      <div class="now-card">
+        <div class="now-card-emoji">🥒</div>
+        <h3>Pickling cucumbers &amp; onions</h3>
+        <p class="now-status">In season &middot; order ahead</p>
+        <p>Garlic, fresh dill, and pickling cucumbers for water-bath canning &mdash; the Rennert family tradition. We also bottle Mild, Medium, and Hot pickled veggies in-house.</p>
+      </div>
+      <div class="now-card">
+        <div class="now-card-emoji">🍅</div>
+        <h3>Heirloom &amp; slicing tomatoes</h3>
+        <p class="now-status">Coming on strong &middot; mid-July</p>
+        <p>Native slicers, yellow lemon tomatoes, and colored cauliflower (purple, cheddar, yellow, white). They go fast &mdash; follow Facebook for daily stand updates.</p>
+      </div>
+      <div class="now-card">
+        <div class="now-card-emoji">🍯</div>
+        <h3>Raw local honey</h3>
+        <p class="now-status">Bottled the night before market</p>
+        <p>Ten-plus years of beekeeping. We light a smoker, harvest the frames, spin, and bottle. A jar from the stand was honey inside a hive 24 hours earlier.</p>
+      </div>
+      <div class="now-card">
+        <div class="now-card-emoji">🌸</div>
+        <h3>Cut flowers &amp; bouquets</h3>
+        <p class="now-status">In season &middot; dahlias, zinnias, more</p>
+        <p>Hand-cut bouquets from the field &mdash; snapdragons, sunflowers, dahlias, and whatever else is blooming. The same weather that grows the food grows the flowers.</p>
+      </div>
+      <div class="now-card">
+        <div class="now-card-emoji">🌶️</div>
+        <h3>Peppers, beans &amp; roots</h3>
+        <p class="now-status">Rotating &middot; June through October</p>
+        <p>Sweet peppers, yellow wax beans, golden &amp; red beets, kohlrabi, chard, collard greens, and Perilla. Greenhouse cucumbers through the shoulder seasons.</p>
+      </div>
+    </div>
+
+    <div class="now-card" style="background:#fff;border:1px solid #eceae2;margin-top:1rem;">
+      <div class="now-card-emoji">💛</div>
+      <h3>Gifts, giveaways &amp; pop-ups</h3>
+      <p class="now-status">Watch Facebook for the next one</p>
+          <p>We run periodic gift-card giveaways and weekday pop-ups (think sweet-potato weight-guess contests and $20 gift-card drawings). One entry per purchase, winner drawn Monday at 5 PM.</p>
+          <p class="now-note"><a href="https://www.facebook.com/PickettProduceWI/" target="_blank" rel="noopener">See the latest on Facebook &rarr;</a></p>
+        </div>
+
+    <div class="now-cta">
+      <p><strong>Want a heads-up before you come out?</strong></p>
+      <a href="https://www.facebook.com/PickettProduceWI/" target="_blank" rel="noopener" class="now-cta-link">Follow us on Facebook for daily stand updates &rarr;</a>
+    </div>
+  </div>
+</section>
+
 <!-- What We Grow -->
 <section id="produce">
   <div class="container">
     <div class="section-label">What We Grow</div>
     <h2 class="section-title">From our fields to your table</h2>
-    <p class="section-desc">Every crop is grown with sustainable practices — crop rotation, beneficial insects, and deep respect for the land that sustains us.</p>
+    <p class="section-desc">Every crop is grown with sustainable practices &mdash; crop rotation, beneficial insects, and deep respect for the land that sustains us.</p>
 
     <div class="produce-grid">
       <div class="produce-card">
         <img src="https://static.wixstatic.com/media/9d2adc_e2a9dbabbf4f4c33b3357e82324d7426~mv2.jpg/v1/fill/w_800,h_600,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/9d2adc_e2a9dbabbf4f4c33b3357e82324d7426~mv2.jpg"
-             alt="Fresh melons">
+             alt="Fresh melons from the Pickett Produce stand">
         <div class="info">
           <h3>Melons &amp; Specialty</h3>
-          <p>Seedless &amp; seeded watermelon, cantaloupe, honeydew — our specialty. Grown for sweetness and size.</p>
+          <p>Seedless &amp; seeded watermelon, cantaloupe, honeydew, and yellow watermelon &mdash; our specialty. Grown for sweetness and size. Peak in July and August.</p>
         </div>
       </div>
       <div class="produce-card">
         <img src="https://static.wixstatic.com/media/9d2adc_b3ea46cd5e7d492db0b1422e14a87f16~mv2.jpg/v1/fill/w_800,h_1067,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Screenshot_20220222-154414_Instagram.jpg"
-             alt="Fresh produce">
+             alt="Fresh tomatoes and field produce at Pickett Produce">
         <div class="info">
-          <h3>Seasonal Produce</h3>
-          <p>Tomatoes, sweet corn, peppers, greens, green beans, and more — harvested at peak and moved straight to market.</p>
+          <h3>Tomatoes, Corn &amp; Field Produce</h3>
+          <p>Heirloom &amp; slicing tomatoes, sweet corn, bell &amp; hot peppers, kohlrabi, chard, collard greens, and Perilla. Greenhouse cucumbers stretch the shoulder season.</p>
         </div>
       </div>
       <div class="produce-card">
         <img src="https://static.wixstatic.com/media/9d2adc_82cdedfd8d874d10873b54f950cfa887~mv2.jpg/v1/fill/w_800,h_798,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/9d2adc_82cdedfd8d874d10873b54f950cfa887~mv2.jpg"
-             alt="Honey and flowers">
+             alt="Honey jars and a fresh-cut bouquet at the Pickett stand">
         <div class="info">
           <h3>Honey, Flowers &amp; More</h3>
-          <p>Raw honey from our own hives (bottled the night before market), cut flowers, and foraged morel mushrooms in season.</p>
+          <p>Raw honey from our own hives (bottled the night before market), cut flowers (dahlias, zinnias, sunflowers), golden &amp; red beets, and foraged morel mushrooms in spring.</p>
         </div>
+      </div>
+      <div class="produce-card">
+        <img src="https://static.wixstatic.com/media/9d2adc_3530ef13718948469196c2829b47c636~mv2_d_2165_1624_s_2.jpg/v1/fill/w_800,h_600,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/9d2adc_3530ef13718948469196c2829b47c636~mv2_d_2165_1624_s_2.jpg"
+             alt="At the Oshkosh Farmers Market under orange canopies">
+        <div class="info">
+          <h3>Pickled Veggies &amp; Pantry</h3>
+          <p>Hand-packed Mild, Medium, and Hot pickled vegetables &mdash; garlic, dill, cukes, and our first onions. Plus locally roasted organic coffee at the farm stand.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="cropland-strip" id="cropland">
+      <div class="cropland-inner">
+        <div class="cropland-text">
+          <h3>We're growing &mdash; looking for cropland</h3>
+          <p>Brady and Bryce are expanding. If you or someone you know has cropland for sale in the Oshkosh, Omro, or Pickett area, we'd love to hear from you. 2026 plantings include corn and possibly oats and soybeans.</p>
+        </div>
+        <a href="mailto:pickettproduce.wi@gmail.com?subject=Cropland%20Lead%20%E2%80%94%20Oshkosh%2FOmro%2FPickett%20area" class="cropland-cta">Email about cropland &rarr;</a>
       </div>
     </div>
   </div>
@@ -533,26 +753,26 @@ section { padding: 6rem 0; }
   <div class="container">
     <div class="section-label">Community First</div>
     <h2 class="section-title">Growing for Oshkosh</h2>
-    <p class="section-desc">Pickett Produce exists because the community showed up. We believe in paying that forward — supporting local agriculture, education, and the people who make this region what it is.</p>
+    <p class="section-desc">Pickett Produce exists because the community showed up. We believe in paying that forward &mdash; supporting local agriculture, education, and the people who make this region what it is.</p>
 
     <div class="community-grid">
       <div class="community-card">
         <div class="icon">🌾</div>
         <h3>FFA &amp; Agricultural Education</h3>
         <p>Brady and Bryce are living proof that FFA works. Both won at state and national levels through Oshkosh West's program. We actively support FFA chapters in Winnebago County and speak to students about careers in modern agriculture.</p>
-        <a href="https://www.ffa.org/" target="_blank">Wisconsin FFA →</a>
+        <a href="https://www.ffa.org/" target="_blank" rel="noopener">National FFA &rarr;</a>
       </div>
       <div class="community-card">
         <div class="icon">🏫</div>
         <h3>Oshkosh West Horticulture</h3>
         <p>The program that started it all. The brothers credit their high school teachers for opening the door to farming. We donate plants, host student visits, and help keep the program growing for the next generation.</p>
-        <a href="https://oshkosh-west-high.oshkosh.k12.wi.us/" target="_blank">Oshkosh West High School →</a>
+        <a href="https://oshkosh-west-high.oshkosh.k12.wi.us/" target="_blank" rel="noopener">Oshkosh West High School &rarr;</a>
       </div>
       <div class="community-card">
         <div class="icon">🌽</div>
         <h3>Oshkosh Farmers Market</h3>
-        <p>Proud vendors at the Oshkosh Farmers Market since 2016. We believe a strong market makes a strong downtown — and we show up rain or shine, June through October, to make it happen.</p>
-        <a href="https://www.osfmi.com/" target="_blank">Oshkosh Farmers Market →</a>
+        <p>Proud vendors at the Oshkosh Saturday Farmers Market since 2016. We believe a strong market makes a strong downtown &mdash; and we show up rain or shine, June through October, to make it happen.</p>
+        <a href="https://www.osfmi.com/" target="_blank" rel="noopener">Oshkosh Farmers Market &rarr;</a>
       </div>
       <div class="community-card">
         <div class="icon">🐝</div>
@@ -562,8 +782,8 @@ section { padding: 6rem 0; }
     </div>
 
     <div class="community-quote">
-      <p>"We have tremendous respect for our land. We want to do our best to only improve the land that we work."</p>
-      <div class="attr">— Bryce Rennert</div>
+      <p>&ldquo;We have tremendous respect for our land. We want to do our best to only improve the land that we work.&rdquo;</p>
+      <div class="attr">&mdash; Bryce Rennert</div>
     </div>
   </div>
 </section>
@@ -578,23 +798,23 @@ section { padding: 6rem 0; }
     <div class="gallery-grid">
       <div class="gallery-item tall">
         <img src="https://static.wixstatic.com/media/9d2adc_f3ee2f08c4e24a34b78cfab54c53ac75~mv2_d_2152_1614_s_2.jpg/v1/fill/w_1200,h_1600,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/IMG_1485.jpg"
-             alt="Farm stand at Oakwood and Witzel">
+             alt="Farm stand at 2803 Witzel Ave, Oshkosh">
       </div>
       <div class="gallery-item">
         <img src="https://static.wixstatic.com/media/9d2adc_3530ef13718948469196c2829b47c636~mv2_d_2165_1624_s_2.jpg/v1/fill/w_1000,h_600,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/9d2adc_3530ef13718948469196c2829b47c636~mv2_d_2165_1624_s_2.jpg"
-             alt="At the farmers market">
+             alt="Pickett Produce at the Oshkosh Farmers Market under orange canopies">
       </div>
       <div class="gallery-item">
         <img src="https://static.wixstatic.com/media/9d2adc_b3ea46cd5e7d492db0b1422e14a87f16~mv2.jpg/v1/fill/w_800,h_600,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Screenshot_20220222-154414_Instagram.jpg"
-             alt="Fresh harvest">
+             alt="A fresh harvest from the Pickett Produce field">
       </div>
       <div class="gallery-item">
         <img src="https://static.wixstatic.com/media/9d2adc_e2a9dbabbf4f4c33b3357e82324d7426~mv2.jpg/v1/fill/w_800,h_600,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/9d2adc_e2a9dbabbf4f4c33b3357e82324d7426~mv2.jpg"
-             alt="Fresh melons">
+             alt="Cantaloupes and melons at the Pickett Produce stand">
       </div>
       <div class="gallery-item tall">
         <img src="https://static.wixstatic.com/media/9d2adc_82cdedfd8d874d10873b54f950cfa887~mv2.jpg/v1/fill/w_800,h_1067,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/9d2adc_82cdedfd8d874d10873b54f950cfa887~mv2.jpg"
-             alt="Fresh produce display">
+             alt="Honey jar and a fresh-cut bouquet on the Pickett stand">
       </div>
     </div>
   </div>
@@ -612,24 +832,24 @@ section { padding: 6rem 0; }
         <h3>Farm Stand</h3>
         <div class="detail">
           <span class="label">Location</span>
-          <span class="value">Oakwood &amp; Witzel, Oshkosh<br><small style="color:#8a887a;">Across from Algoma Town Hall</small></span>
+          <span class="value">2803 Witzel Ave, Oshkosh<br><small style="color:#8a887a;">Corner of Oakwood &amp; Witzel, across from Algoma Town Hall</small></span>
         </div>
         <div class="detail">
           <span class="label">Hours</span>
-          <span class="value">Mon · Tue · Wed · Fri<br><small style="color:#8a887a;">Hours vary — check Facebook</small></span>
+          <span class="value">Mon&ndash;Sat, 9 AM &ndash; 5 PM<br><small style="color:#8a887a;">Hours vary by weather &mdash; check Facebook</small></span>
         </div>
         <div class="detail">
           <span class="label">What's Fresh</span>
-          <span class="value">Seasonal produce, honey, flowers</span>
+          <span class="value">Seasonal produce, honey, flowers, pickled veggies, locally roasted coffee</span>
         </div>
         <div class="detail">
           <span class="label">Gift Cards</span>
-          <span class="value"><a href="https://app.squareup.com/gift/MLCW8PXQ0FYY0/order" target="_blank" style="color:#3a7a3f;font-weight:600;text-decoration:underline;">Buy a digital gift card →</a><br><small style="color:#8a887a;">Redeemable at the stand &amp; market</small></span>
+          <span class="value"><a href="https://app.squareup.com/gift/MLCW8PXQ0FYY0/order" target="_blank" rel="noopener" style="color:#3a7a3f;font-weight:600;text-decoration:underline;">Buy a digital gift card &rarr;</a><br><small style="color:#8a887a;">Redeemable at the stand &amp; market</small></span>
         </div>
         <div class="map-placeholder">
-          <a href="https://www.openstreetmap.org/?mlat=44.0185&mlon=-88.6032&zoom=16" target="_blank" style="display:flex;align-items:center;justify-content:center;gap:0.5rem;width:100%;height:100%;color:#5a5852;font-size:0.82rem;font-weight:500;text-decoration:none;">
+          <a href="https://www.openstreetmap.org/?mlat=44.0185&mlon=-88.6032&zoom=16" target="_blank" rel="noopener">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-            Oakwood &amp; Witzel · Oshkosh, WI
+            2803 Witzel Ave &middot; Oshkosh, WI 54904
           </a>
         </div>
       </div>
@@ -637,20 +857,24 @@ section { padding: 6rem 0; }
         <h3>Farmers Market</h3>
         <div class="detail">
           <span class="label">When</span>
-          <span class="value">Saturdays, 8AM – 12:30PM<br><small style="color:#8a887a;">June through October · Rain or shine</small></span>
+          <span class="value">Saturdays, 8 AM &ndash; 12:30 PM<br><small style="color:#8a887a;">May 30 &ndash; Oct 31, 2026 &middot; <strong>No market July 4</strong> &middot; Rain or shine</small></span>
         </div>
         <div class="detail">
           <span class="label">Where</span>
-          <span class="value">400 &amp; 500 Blocks N Main St<br><small style="color:#8a887a;">Downtown Oshkosh · Look for orange canopies</small></span>
+          <span class="value">400 &amp; 500 Blocks N Main St<br><small style="color:#8a887a;">Downtown Oshkosh &middot; Look for the orange canopies near Fletch's</small></span>
         </div>
         <div class="detail">
           <span class="label">Find Us</span>
           <span class="value">Near Fletch's Sideyard &amp; Patio</span>
         </div>
+        <div class="detail">
+          <span class="label">Permit</span>
+          <span class="value" style="font-size:0.78rem;">Transient merchant permit issued by the Town of Algoma (Mar 18, 2026): June 1 &ndash; Oct 31, 2026. <small style="color:#8a887a;">Stand closed Aug 11 for election day. Parking on the west side of the lot.</small></span>
+        </div>
         <div class="map-placeholder">
-          <a href="https://www.openstreetmap.org/?mlat=44.0222&mlon=-88.5426&zoom=16" target="_blank" style="display:flex;align-items:center;justify-content:center;gap:0.5rem;width:100%;height:100%;color:#5a5852;font-size:0.82rem;font-weight:500;text-decoration:none;">
+          <a href="https://www.openstreetmap.org/?mlat=44.0222&mlon=-88.5426&zoom=16" target="_blank" rel="noopener">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-            Downtown Oshkosh · N Main St
+            Downtown Oshkosh &middot; N Main St
           </a>
         </div>
       </div>
@@ -662,22 +886,22 @@ section { padding: 6rem 0; }
 <section id="cta">
   <div class="container">
     <h2>Join the harvest</h2>
-    <p>Be the first to know what's fresh — sign up for our newsletter and we'll send updates straight to your inbox.</p>
+    <p>Pick up a digital gift card for someone who'd never buy themselves fresh flowers, or just send it to yourself so the stand knows you're coming.</p>
 
     <form class="newsletter-form" action="#" method="post">
-      <input type="email" placeholder="Your email address" required>
+      <input type="email" placeholder="Your email address" aria-label="Email address" required>
       <button type="submit">Subscribe</button>
     </form>
 
     <div class="cta-group" style="margin-top: 2.5rem;">
-      <a href="https://app.squareup.com/gift/MLCW8PXQ0FYY0/order" target="_blank" class="cta-primary">
+      <a href="https://app.squareup.com/gift/MLCW8PXQ0FYY0/order" target="_blank" rel="noopener" class="cta-primary">
         🎁 Buy a Gift Card
       </a>
-      <a href="https://www.facebook.com/PickettProduceWI/" target="_blank" class="cta-secondary">
+      <a href="https://www.facebook.com/PickettProduceWI/" target="_blank" rel="noopener" class="cta-secondary">
         Follow on Facebook
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
       </a>
-      <a href="https://www.instagram.com/pickettproduce/" target="_blank" class="cta-secondary">
+      <a href="https://www.instagram.com/pickettproduce/" target="_blank" rel="noopener" class="cta-secondary">
         Follow on Instagram
       </a>
     </div>
@@ -687,12 +911,12 @@ section { padding: 6rem 0; }
 <footer class="footer-bottom">
   <div class="container">
     <div class="social">
-      <a href="https://www.facebook.com/PickettProduceWI/" target="_blank">Facebook</a>
-      <a href="https://www.instagram.com/pickettproduce/" target="_blank">Instagram</a>
-      <a href="https://www.pickettproduce.com/" target="_blank">Website</a>
+      <a href="https://www.facebook.com/PickettProduceWI/" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://www.instagram.com/pickettproduce/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.pickettproduce.com/" target="_blank" rel="noopener">Wix site</a>
       <a href="mailto:pickettproduce.wi@gmail.com">Email</a>
     </div>
-    <p>Pickett Produce, LLC &middot; Oshkosh, Wisconsin &middot; 920-379-0384</p>
+    <p>Pickett Produce, LLC &middot; 2803 Witzel Ave, Oshkosh, WI 54904 &middot; 920-379-0384 &middot; pickettproduce.wi@gmail.com</p>
   </div>
 </footer>
 
@@ -706,9 +930,11 @@ window.addEventListener('scroll', () => {
 // Smooth scroll for anchor links
 document.querySelectorAll('a[href^="#"]').forEach(a => {
   a.addEventListener('click', e => {
-    e.preventDefault();
-    const el = document.querySelector(a.getAttribute('href'));
-    if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    const href = a.getAttribute('href');
+    if (href.length > 1) {
+      const el = document.querySelector(href);
+      if (el) { e.preventDefault(); el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+    }
   });
 });
 </script>
