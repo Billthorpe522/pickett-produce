@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Pickett Produce — first-generation family farm in Oshkosh, WI run by identical twin brothers Brady & Bryce Rennert. Farm stand at 2803 Witzel Ave, Oshkosh Farmers Market Saturdays, raw honey, cut flowers, melons, sweet corn, heirloom tomatoes, and more.">
-  <meta property="og:title" content="Pickett Produce — Fresh from Oshkosh">
-  <meta property="og:description" content="Family farm stand in Oshkosh, WI. Tomatoes, melons, sweet corn, raw honey, cut flowers. Saturdays at the Oshkosh Farmers Market. Mon–Sat 9–5 at 2803 Witzel Ave.">
+  <meta name="description" content="Pickett Produce — first-generation family farm in Oshkosh, WI run by identical twin brothers Brady & Bryce Rennert. Farm stand at 2803 Witzel Ave, Oshkosh Farmers Market Saturdays, raw honey, cut flowers, melons, sweet corn, heirloom tomatoes, wild-foraged morel mushrooms in spring, and more.">
+    <meta property="og:title" content="Pickett Produce — Fresh from Oshkosh">
+    <meta property="og:description" content="Family farm stand in Oshkosh, WI. Tomatoes, melons, sweet corn, raw honey, cut flowers, and wild-foraged morels in spring. Saturdays at the Oshkosh Farmers Market. Mon–Sat 9–5 at 2803 Witzel Ave.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://billthorpe522.github.io/pickett-produce/">
   <meta name="theme-color" content="#3a7a3f">
@@ -52,7 +52,7 @@
     ]
   }
   </script>
-<!-- cache-bust: 2026-07-17 -->
+<!-- cache-bust: 2026-07-25 -->
 <style>
 /* ── Reset & Base ── */
 *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
@@ -336,6 +336,58 @@ section { padding: 6rem 0; }
   font-size: 0.82rem; color: #6a6860; line-height: 1.5;
 }
 
+/* ── Morels ── */
+#morels { background: #f7f1e3; }
+.morel-layout {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 3rem;
+  align-items: start;
+}
+.morel-text { min-width: 0; }
+.morel-photo {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  position: sticky;
+  top: 100px;
+}
+.morel-photo img {
+  width: 100%;
+  border-radius: 1rem;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+  object-fit: cover;
+}
+.morel-photo img:first-child {
+  aspect-ratio: 4/5;
+}
+.morel-photo img:nth-child(2) {
+  aspect-ratio: 4/3;
+}
+@media (max-width: 900px) {
+  .morel-layout { grid-template-columns: 1fr; }
+  .morel-photo { position: static; order: -1; }
+}
+.morel-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+  margin-top: 2rem;
+  padding: 1.75rem;
+  background: #fff;
+  border-radius: 1rem;
+  border: 1px solid #eceae2;
+}
+.morel-detail { display: flex; flex-direction: column; gap: 0.35rem; }
+.morel-detail .label {
+  font-size: 0.7rem; font-weight: 600; letter-spacing: 0.12em;
+  text-transform: uppercase; color: #8a887a;
+}
+.morel-detail .value { font-size: 0.95rem; color: #2a2824; line-height: 1.5; }
+@media (max-width: 640px) {
+  .morel-grid { grid-template-columns: 1fr; }
+}
+
 /* ── Community ── */
 #community { background: #2a3a2a; color: #e0e8d8; }
 #community .section-label { color: #8aaa7a; }
@@ -583,6 +635,27 @@ section { padding: 6rem 0; }
   </div>
 </nav>
 
+<!--
+═══════════════════════════════════════════════════════════════════════
+  PHOTO SLOTS — Bill, drop your photos into these slots.
+  Each slot has a clear REPLACE comment + filename + what it should be.
+  Filenames are case-sensitive. Use .jpg or .webp (webp is smaller).
+═══════════════════════════════════════════════════════════════════════
+
+  SLOT A  →  Hero/morels section photo (mushrooms in hand, basket, or forest floor)
+  SLOT B  →  Side photo in morels section (Brady/Bryce foraging, camping, or land)
+  SLOT C  →  Produce photo (today's harvest on the stand table)
+  SLOT D  →  Family photo (Brady & Bryce together, ideally at the farm)
+  SLOT E  →  Market day photo (orange canopies, downtown Oshkosh)
+  SLOT F  →  Optional: Our Story section photo (replaces current hotlinked Wix photo)
+  SLOT G  →  Optional: Hero background (only if you have a killer 2026 stand shot)
+  SLOT H  →  Optional: Seasons timeline (spring morels, summer stand, fall pumpkins, winter greenhouse)
+
+  Tip: name your files slot-a-morels-hero.jpg, slot-b-foraging.jpg etc.
+  Then update the src="..." in the matching REPLACE block below.
+═══════════════════════════════════════════════════════════════════════
+-->
+
 <!-- Hero -->
 <section class="hero">
   <div class="hero-bg"></div>
@@ -605,9 +678,12 @@ section { padding: 6rem 0; }
     <div class="section-label">Our Story</div>
     <div class="story-layout">
       <div class="story-image">
-        <img src="https://static.wixstatic.com/media/9d2adc_3530ef13718948469196c2829b47c636~mv2_d_2165_1624_s_2.jpg/v1/fill/w_1000,h_750,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/9d2adc_3530ef13718948469196c2829b47c636~mv2_d_2165_1624_s_2.jpg"
-             alt="Pickett Produce farm stand">
-      </div>
+              <!-- SLOT F — Our Story photo. REPLACE with images/slot-f-story.jpg (Brady/Bryce at the stand, or family photo)
+                   Falls back to hotlinked Wix photo if not uploaded yet. -->
+              <img src="images/slot-f-story.jpg"
+                   alt="Brady and Bryce Rennert at the Pickett Produce farm stand in Oshkosh, Wisconsin"
+                   onerror="this.onerror=null;this.src='https://static.wixstatic.com/media/9d2adc_3530ef13718948469196c2829b47c636~mv2_d_2165_1624_s_2.jpg/v1/fill/w_1000,h_750,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/9d2adc_3530ef13718948469196c2829b47c636~mv2_d_2165_1624_s_2.jpg';">
+            </div>
       <div class="story-content">
         <h2>From the soil up &mdash; the Rennert brothers</h2>
         <p><strong>Brady and Bryce Rennert</strong> are identical twin brothers and first-generation farmers. They didn't grow up on a farm &mdash; they chose this path. It started in the horticulture program at Oshkosh West High School, where they discovered a love for growing things that went far deeper than a class project.</p>
@@ -618,16 +694,19 @@ section { padding: 6rem 0; }
           <div class="attr">&mdash; Brady Rennert</div>
         </div>
 
-        <p>In 2016, they set up their first booth at the Oshkosh Farmers Market. Today they run a full operation &mdash; fields, greenhouses, honeybee hives, and a farm stand open six days a week &mdash; all while staying deeply hands-on from soil prep to Saturday sales.</p>
+        <p>In 2016, they set up their first booth at the Oshkosh Farmers Market. A few years later, when COVID changed how people shopped for food, they launched a CSA program so customers could get fresh produce without coming to the market &mdash; delivering boxes every Thursday from Neenah down to North Fond du Lac. The CSA is on pause for 2026 while they focus on the stand and the Saturday booth.</p>
+
+        <p>Today they run a full operation &mdash; fields, greenhouses, honeybee hives, and a farm stand open six days a week &mdash; all while staying deeply hands-on from soil prep to Saturday sales. In winter they keep cold-tolerant lettuce and spinach going in the greenhouses, usually through January, before taking a well-earned few weeks off.</p>
 
         <p style="font-size:0.85rem;color:#8a887a;margin-top:-0.5rem;font-style:italic;">Note: our CSA program is on hiatus for the 2026 season while we focus on the farm stand and the Saturday market. We hope to bring it back in a future season.</p>
 
         <div class="story-highlights">
-          <div class="story-highlight"><div class="num">2016</div><div class="label">First Farmers Market</div></div>
-          <div class="story-highlight"><div class="num">10+</div><div class="label">Years Beekeeping</div></div>
-          <div class="story-highlight"><div class="num">2x</div><div class="label">FFA State &amp; National Champs</div></div>
-          <div class="story-highlight"><div class="num">8&ndash;10</div><div class="label">Peak Season Staff</div></div>
-        </div>
+                  <div class="story-highlight"><div class="num">2016</div><div class="label">First Farmers Market</div></div>
+                  <div class="story-highlight"><div class="num">2020</div><div class="label">CSA Founded <small style="font-size:0.65rem;font-weight:500;color:#8a887a;">(paused 2026)</small></div></div>
+                  <div class="story-highlight"><div class="num">11+</div><div class="label">Years Beekeeping</div></div>
+                  <div class="story-highlight"><div class="num">2x</div><div class="label">FFA State &amp; National Champs</div></div>
+                  <div class="story-highlight"><div class="num">8&ndash;10</div><div class="label">Peak Season Staff</div></div>
+                </div>
       </div>
     </div>
   </div>
@@ -644,7 +723,7 @@ section { padding: 6rem 0; }
       <div class="now-card">
         <div class="now-card-emoji">🌽</div>
         <h3>Sweet corn</h3>
-        <p class="now-status">In season &middot; first pick mid-July</p>
+        <p class="now-status">In season &middot; peak now</p>
         <p>Early variety is small-eared but full-flavored. Picked at dawn, on the stand by 9.</p>
       </div>
       <div class="now-card">
@@ -656,7 +735,7 @@ section { padding: 6rem 0; }
       <div class="now-card">
         <div class="now-card-emoji">🍅</div>
         <h3>Heirloom &amp; slicing tomatoes</h3>
-        <p class="now-status">Coming on strong &middot; mid-July</p>
+        <p class="now-status">In season &middot; peak now</p>
         <p>Native slicers, yellow lemon tomatoes, and colored cauliflower (purple, cheddar, yellow, white). They go fast &mdash; follow Facebook for daily stand updates.</p>
       </div>
       <div class="now-card">
@@ -703,37 +782,43 @@ section { padding: 6rem 0; }
 
     <div class="produce-grid">
       <div class="produce-card">
-        <img src="https://static.wixstatic.com/media/9d2adc_e2a9dbabbf4f4c33b3357e82324d7426~mv2.jpg/v1/fill/w_800,h_600,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/9d2adc_e2a9dbabbf4f4c33b3357e82324d7426~mv2.jpg"
-             alt="Fresh melons from the Pickett Produce stand">
-        <div class="info">
-          <h3>Melons &amp; Specialty</h3>
-          <p>Seedless &amp; seeded watermelon, cantaloupe, honeydew, and yellow watermelon &mdash; our specialty. Grown for sweetness and size. Peak in July and August.</p>
-        </div>
-      </div>
-      <div class="produce-card">
-        <img src="https://static.wixstatic.com/media/9d2adc_b3ea46cd5e7d492db0b1422e14a87f16~mv2.jpg/v1/fill/w_800,h_1067,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Screenshot_20220222-154414_Instagram.jpg"
-             alt="Fresh tomatoes and field produce at Pickett Produce">
-        <div class="info">
-          <h3>Tomatoes, Corn &amp; Field Produce</h3>
-          <p>Heirloom &amp; slicing tomatoes, sweet corn, bell &amp; hot peppers, kohlrabi, chard, collard greens, and Perilla. Greenhouse cucumbers stretch the shoulder season.</p>
-        </div>
-      </div>
-      <div class="produce-card">
-        <img src="https://static.wixstatic.com/media/9d2adc_82cdedfd8d874d10873b54f950cfa887~mv2.jpg/v1/fill/w_800,h_798,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/9d2adc_82cdedfd8d874d10873b54f950cfa887~mv2.jpg"
-             alt="Honey jars and a fresh-cut bouquet at the Pickett stand">
-        <div class="info">
-          <h3>Honey, Flowers &amp; More</h3>
-          <p>Raw honey from our own hives (bottled the night before market), cut flowers (dahlias, zinnias, sunflowers), golden &amp; red beets, and foraged morel mushrooms in spring.</p>
-        </div>
-      </div>
-      <div class="produce-card">
-        <img src="https://static.wixstatic.com/media/9d2adc_3530ef13718948469196c2829b47c636~mv2_d_2165_1624_s_2.jpg/v1/fill/w_800,h_600,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/9d2adc_3530ef13718948469196c2829b47c636~mv2_d_2165_1624_s_2.jpg"
-             alt="At the Oshkosh Farmers Market under orange canopies">
-        <div class="info">
-          <h3>Pickled Veggies &amp; Pantry</h3>
-          <p>Hand-packed Mild, Medium, and Hot pickled vegetables &mdash; garlic, dill, cukes, and our first onions. Plus locally roasted organic coffee at the farm stand.</p>
-        </div>
-      </div>
+              <img src="https://static.wixstatic.com/media/9d2adc_e2a9dbabbf4f4c33b3357e82324d7426~mv2.jpg/v1/fill/w_800,h_600,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/9d2adc_e2a9dbabbf4f4c33b3357e82324d7426~mv2.jpg"
+                   alt="Fresh melons from the Pickett Produce stand">
+              <div class="info">
+                <h3>Melons &amp; Specialty</h3>
+                <p>Seedless &amp; seeded watermelon, cantaloupe, honeydew, and yellow watermelon &mdash; our specialty. Grown for sweetness and size. Peak in July and August.</p>
+              </div>
+            </div>
+            <div class="produce-card">
+              <!-- PRODUCE CARD: Tomatoes/Corn — replaced with new sweet corn photo -->
+              <img src="images/slot-g-corn.jpg"
+                   alt="Sweet corn and field produce from Pickett Produce"
+                   onerror="this.onerror=null;this.src='https://static.wixstatic.com/media/9d2adc_b3ea46cd5e7d492db0b1422e14a87f16~mv2.jpg/v1/fill/w_800,h_1067,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Screenshot_20220222-154414_Instagram.jpg';">
+              <div class="info">
+                <h3>Tomatoes, Corn &amp; Field Produce</h3>
+                <p>Heirloom &amp; slicing tomatoes, sweet corn, bell &amp; hot peppers, kohlrabi, chard, collard greens, and Perilla. Greenhouse cucumbers stretch the shoulder season.</p>
+              </div>
+            </div>
+            <div class="produce-card">
+              <!-- PRODUCE CARD: Honey/Flowers — replaced with new sunflowers photo -->
+              <img src="images/slot-5-flowers.jpg"
+                   alt="Cut sunflowers from Pickett Produce's flower garden"
+                   onerror="this.onerror=null;this.src='https://static.wixstatic.com/media/9d2adc_82cdedfd8d874d10873b54f950cfa887~mv2.jpg/v1/fill/w_800,h_798,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/9d2adc_82cdedfd8d874d10873b54f950cfa887~mv2.jpg';">
+              <div class="info">
+                <h3>Honey, Flowers &amp; More</h3>
+                <p>Raw honey from our own hives (bottled the night before market), cut flowers (dahlias, zinnias, sunflowers), golden &amp; red beets, and foraged morel mushrooms in spring.</p>
+              </div>
+            </div>
+            <div class="produce-card">
+              <!-- PRODUCE CARD: Pickled Veggies — replaced with new pickling cukes photo -->
+              <img src="images/slot-6-cukes.jpg"
+                   alt="Pickling cucumbers fresh from the field, ready for water-bath canning"
+                   onerror="this.onerror=null;this.src='https://static.wixstatic.com/media/9d2adc_3530ef13718948469196c2829b47c636~mv2_d_2165_1624_s_2.jpg/v1/fill/w_800,h_600,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/9d2adc_3530ef13718948469196c2829b47c636~mv2_d_2165_1624_s_2.jpg';">
+              <div class="info">
+                <h3>Pickled Veggies &amp; Pantry</h3>
+                <p>Hand-packed Mild, Medium, and Hot pickled vegetables &mdash; garlic, dill, cukes, and our first onions. Plus locally roasted organic coffee at the farm stand.</p>
+              </div>
+            </div>
     </div>
 
     <div class="cropland-strip" id="cropland">
@@ -744,6 +829,49 @@ section { padding: 6rem 0; }
         </div>
         <a href="mailto:pickettproduce.wi@gmail.com?subject=Cropland%20Lead%20%E2%80%94%20Oshkosh%2FOmro%2FPickett%20area" class="cropland-cta">Email about cropland &rarr;</a>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- Morel Mushrooms -->
+<section id="morels">
+  <div class="container">
+    <div class="morel-layout">
+      <div class="morel-text">
+        <div class="section-label">Seasonal &middot; Spring</div>
+        <h2 class="section-title">Wild-foraged morel mushrooms</h2>
+        <p class="section-desc">Every April and May, Brady and Bryce head out to their own land in Winnebago County and forage morels the old-fashioned way &mdash; camping overnight, hiking the property at dawn, and bringing back what they find. The season is short (mid-April to mid-May) and weather-dependent. We sell fresh morels at the stand while supplies last, and keep a waiting list for everyone who wants a heads-up when they come in.</p>
+
+        <div class="morel-grid">
+          <div class="morel-detail">
+            <span class="label">Season</span>
+            <span class="value">Mid-April to mid-May &middot; weather permitting</span>
+          </div>
+          <div class="morel-detail">
+            <span class="label">Where</span>
+            <span class="value">Wild-foraged on the Rennerts&rsquo; own land in Winnebago County</span>
+          </div>
+          <div class="morel-detail">
+            <span class="label">How</span>
+            <span class="value">Family tradition &mdash; overnight camp + dawn hike + hand-picked</span>
+          </div>
+          <div class="morel-detail">
+            <span class="label">Get one</span>
+            <span class="value">Buy at the farm stand while supplies last, or <a href="mailto:pickettproduce.wi@gmail.com?subject=Morel%20Mushroom%20Waiting%20List%202027" style="color:#3a7a3f;font-weight:600;text-decoration:underline;">join the 2027 waiting list &rarr;</a></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="morel-photo">
+              <!-- SLOT A — Morels hero photo. ACTIVE: real morel in habitat (Winnebago County forest floor). -->
+              <img src="images/slot-a-morels-hero.jpg"
+                   alt="A wild-foraged morel mushroom growing on the forest floor of the Rennert family's Winnebago County property"
+                   onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 400%22><rect fill=%22%23d4c4a0%22 width=%22400%22 height=%22400%22/><text x=%2250%25%22 y=%2250%25%22 font-family=%22Georgia%22 font-size=%2220%22 fill=%22%235a4a30%22 text-anchor=%22middle%22 dominant-baseline=%22middle%22>Photo slot A &#8212; morels</text></svg>';">
+              <!-- SLOT B — Optional second photo (foraging scene / camping / land). REPLACE with images/slot-b-foraging.jpg -->
+              <img src="images/slot-b-foraging.jpg"
+                   alt="Brady or Bryce foraging for morels at dawn on their Winnebago County property"
+                   onerror="this.onerror=null;this.style.display='none';">
+            </div>
     </div>
   </div>
 </section>
@@ -796,27 +924,66 @@ section { padding: 6rem 0; }
     <p class="section-desc">A glimpse into the fields, the harvest, and the people who bring your food from seed to stand.</p>
 
     <div class="gallery-grid">
-      <div class="gallery-item tall">
-        <img src="https://static.wixstatic.com/media/9d2adc_f3ee2f08c4e24a34b78cfab54c53ac75~mv2_d_2152_1614_s_2.jpg/v1/fill/w_1200,h_1600,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/IMG_1485.jpg"
-             alt="Farm stand at 2803 Witzel Ave, Oshkosh">
-      </div>
-      <div class="gallery-item">
-        <img src="https://static.wixstatic.com/media/9d2adc_3530ef13718948469196c2829b47c636~mv2_d_2165_1624_s_2.jpg/v1/fill/w_1000,h_600,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/9d2adc_3530ef13718948469196c2829b47c636~mv2_d_2165_1624_s_2.jpg"
-             alt="Pickett Produce at the Oshkosh Farmers Market under orange canopies">
-      </div>
-      <div class="gallery-item">
-        <img src="https://static.wixstatic.com/media/9d2adc_b3ea46cd5e7d492db0b1422e14a87f16~mv2.jpg/v1/fill/w_800,h_600,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Screenshot_20220222-154414_Instagram.jpg"
-             alt="A fresh harvest from the Pickett Produce field">
-      </div>
-      <div class="gallery-item">
-        <img src="https://static.wixstatic.com/media/9d2adc_e2a9dbabbf4f4c33b3357e82324d7426~mv2.jpg/v1/fill/w_800,h_600,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/9d2adc_e2a9dbabbf4f4c33b3357e82324d7426~mv2.jpg"
-             alt="Cantaloupes and melons at the Pickett Produce stand">
-      </div>
-      <div class="gallery-item tall">
-        <img src="https://static.wixstatic.com/media/9d2adc_82cdedfd8d874d10873b54f950cfa887~mv2.jpg/v1/fill/w_800,h_1067,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/9d2adc_82cdedfd8d874d10873b54f950cfa887~mv2.jpg"
-             alt="Honey jar and a fresh-cut bouquet on the Pickett stand">
-      </div>
-    </div>
+          <!--
+            GALLERY SLOT MAP (8 slots):
+            SLOT 1 — Hero stand shot (currently hotlinked Wix photo — REPLACE when you upload)
+            SLOT 2 — Market day under orange canopies (REPLACE — use SLOT E from your drop)
+            SLOT 3 — Fresh harvest on the stand table (REPLACE — use SLOT C)
+            SLOT 4 — Cantaloupes / melons close-up (REPLACE — keep if no better option)
+            SLOT 5 — Honey jar + bouquet (REPLACE — keep or use SLOT D family shot)
+            SLOT 6 — Brady & Bryce together (NEW — family / people)
+            SLOT 7 — Greenhouse or winter growing (NEW — seasonal context)
+            SLOT 8 — Saturday market crowd (NEW — community)
+          -->
+          <div class="gallery-item tall">
+                  <!-- SLOT 1 — Hero stand shot. ACTIVE: peppers + cucumbers. -->
+                  <img src="images/slot-c-produce.jpg"
+                       alt="Fresh green peppers and cucumbers on the Pickett Produce farm stand"
+                       onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 600%22><rect fill=%22%23a8c4a0%22 width=%22400%22 height=%22600%22/><text x=%2250%25%22 y=%2250%25%22 font-family=%22Georgia%22 font-size=%2218%22 fill=%22%233a4a30%22 text-anchor=%22middle%22 dominant-baseline=%22middle%22>Slot 1 &#8212; hero stand</text></svg>';">
+                </div>
+                <div class="gallery-item">
+                        <!-- SLOT 2 — Market day under orange canopies. ACTIVE: sweet corn at stand. -->
+                        <img src="images/slot-g-corn.jpg"
+                             alt="Fresh-picked sweet corn piled at the Pickett Produce farm stand"
+                             onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22><rect fill=%22%23f0b860%22 width=%22400%22 height=%22300%22/><text x=%2250%25%22 y=%2250%25%22 font-family=%22Georgia%22 font-size=%2218%22 fill=%22%235a4a20%22 text-anchor=%22middle%22 dominant-baseline=%22middle%22>Slot 2 &#8212; sweet corn</text></svg>';">
+                      </div>
+                <div class="gallery-item">
+                        <!-- SLOT 3 — Fresh harvest on the stand. ACTIVE: tricolor cauliflower basket (white + cheddar + purple). -->
+                        <img src="images/slot-3-cauliflower.jpg"
+                             alt="Tricolor cauliflower — white, cheddar orange, and purple — at the Pickett Produce stand"
+                             onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22><rect fill=%22%23c8d4a0%22 width=%22400%22 height=%22300%22/><text x=%2250%25%22 y=%2250%25%22 font-family=%22Georgia%22 font-size=%2218%22 fill=%22%233a4a20%22 text-anchor=%22middle%22 dominant-baseline=%22middle%22>Slot 3 &#8212; produce</text></svg>';">
+                      </div>
+                <div class="gallery-item">
+                  <!-- SLOT 4 — Cantaloupes / melons. ACTIVE: heirloom tomatoes on stand. -->
+                  <img src="images/slot-4-tomatoes.jpg"
+                       alt="Heirloom tomatoes in red, orange, and yellow varieties on the Pickett Produce stand"
+                       onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22><rect fill=%22%23e0c890%22 width=%22400%22 height=%22300%22/><text x=%2250%25%22 y=%2250%25%22 font-family=%22Georgia%22 font-size=%2218%22 fill=%22%235a4a20%22 text-anchor=%22middle%22 dominant-baseline=%22middle%22>Slot 4 &#8212; tomatoes</text></svg>';">
+                </div>
+                <div class="gallery-item tall">
+                  <!-- SLOT 5 — Honey + bouquet. ACTIVE: sunflowers. -->
+                  <img src="images/slot-5-flowers.jpg"
+                       alt="Cut sunflowers in a bucket at the Pickett Produce farm stand"
+                       onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 600%22><rect fill=%22%23f0d090%22 width=%22400%22 height=%22600%22/><text x=%2250%25%22 y=%2250%25%22 font-family=%22Georgia%22 font-size=%2218%22 fill=%22%235a4a20%22 text-anchor=%22middle%22 dominant-baseline=%22middle%22>Slot 5 &#8212; flowers</text></svg>';">
+                </div>
+                <div class="gallery-item">
+                  <!-- SLOT 6 — Brady & Bryce together (NEW). ACTIVE: cukes on grass at farm. -->
+                  <img src="images/slot-6-cukes.jpg"
+                       alt="Pickling cucumbers fresh from the field, ready for market"
+                       onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22><rect fill=%22%23a8b8c0%22 width=%22400%22 height=%22300%22/><text x=%2250%25%22 y=%2250%25%22 font-family=%22Georgia%22 font-size=%2218%22 fill=%22%232a3a40%22 text-anchor=%22middle%22 dominant-baseline=%22middle%22>Slot 6 &#8212; the brothers</text></svg>';">
+                </div>
+                <div class="gallery-item">
+                  <!-- SLOT 7 — Greenhouse / seasonal (NEW). ACTIVE: potatoes in pint baskets. -->
+                  <img src="images/slot-7-potatoes.jpg"
+                       alt="Red and gold potatoes in pint baskets at the Pickett Produce stand"
+                       onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22><rect fill=%22%23b8c8a8%22 width=%22400%22 height=%22300%22/><text x=%2250%25%22 y=%2250%25%22 font-family=%22Georgia%22 font-size=%2218%22 fill=%22%232a4030%22 text-anchor=%22middle%22 dominant-baseline=%22middle%22>Slot 7 &#8212; roots</text></svg>';">
+                </div>
+                <div class="gallery-item">
+                  <!-- SLOT 8 — Saturday market crowd (NEW). ACTIVE: yellow wax beans + green beans. -->
+                  <img src="images/slot-8-beans.jpg"
+                       alt="Yellow wax beans and green beans at the Pickett Produce stand"
+                       onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22><rect fill=%22%23d4a878%22 width=%22400%22 height=%22300%22/><text x=%2250%25%22 y=%2250%25%22 font-family=%22Georgia%22 font-size=%2218%22 fill=%22%23403010%22 text-anchor=%22middle%22 dominant-baseline=%22middle%22>Slot 8 &#8212; beans</text></svg>';">
+                </div>
+              </div>
   </div>
 </section>
 
@@ -885,24 +1052,19 @@ section { padding: 6rem 0; }
 <!-- CTA -->
 <section id="cta">
   <div class="container">
-    <h2>Join the harvest</h2>
-    <p>Pick up a digital gift card for someone who'd never buy themselves fresh flowers, or just send it to yourself so the stand knows you're coming.</p>
+    <h2>Stay in the loop</h2>
+    <p>The fastest way to know what&rsquo;s on the stand is Facebook &mdash; we post almost every day with photos of what&rsquo;s just been picked.</p>
 
-    <form class="newsletter-form" action="#" method="post">
-      <input type="email" placeholder="Your email address" aria-label="Email address" required>
-      <button type="submit">Subscribe</button>
-    </form>
-
-    <div class="cta-group" style="margin-top: 2.5rem;">
-      <a href="https://app.squareup.com/gift/MLCW8PXQ0FYY0/order" target="_blank" rel="noopener" class="cta-primary">
-        🎁 Buy a Gift Card
-      </a>
-      <a href="https://www.facebook.com/PickettProduceWI/" target="_blank" rel="noopener" class="cta-secondary">
-        Follow on Facebook
+    <div class="cta-group" style="margin-top: 2rem;">
+      <a href="https://www.facebook.com/PickettProduceWI/" target="_blank" rel="noopener" class="cta-primary">
+        Follow on Facebook for daily stand updates
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
       </a>
       <a href="https://www.instagram.com/pickettproduce/" target="_blank" rel="noopener" class="cta-secondary">
         Follow on Instagram
+      </a>
+      <a href="https://app.squareup.com/gift/MLCW8PXQ0FYY0/order" target="_blank" rel="noopener" class="cta-secondary">
+        🎁 Buy a digital gift card
       </a>
     </div>
   </div>
